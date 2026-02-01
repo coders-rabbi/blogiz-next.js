@@ -4,3 +4,4 @@
 2. Install dependencies using `npm install`.
 3. Run the project using `npm run dev`.
 # blogiz-next.js
+# blogiz-next.js
